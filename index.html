@@ -489,6 +489,14 @@ tw-hook[name="piano2"] {
 
   function goNext() {
     var name = solved ? "ok" : "bad";
+    if (solved) {
+      // 在点击（用户手势）中直接开始播放，保证手机浏览器不拦截
+      musicOn = true;
+      var a = getAudio();
+      a.muted = false;
+      var p = a.play();
+      if (p && p.catch) { p.catch(function () {}); }
+    }
     var l = document.querySelector('tw-hook[name="' + name + '"] tw-link');
     if (l) { l.click(); }
   }
@@ -571,16 +579,7 @@ tw-hook[name="piano2"] {
     }
   }
 
-  // 第一次点击时解锁音频（手机浏览器要求用户手势后才能播放）
-  function unlock() {
-    var a = getAudio();
-    var p = a.play();
-    if (p && p.then) {
-      p.then(function () { if (!musicOn) { try { a.pause(); a.currentTime = 0; } catch (e) {} } }).catch(function () {});
-    }
-    document.removeEventListener("click", unlock, true);
-  }
-  document.addEventListener("click", unlock, true);
+
 
   function scan() {
     var h = document.querySelector('tw-hook[name="piano"]');
