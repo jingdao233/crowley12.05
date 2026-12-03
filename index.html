@@ -619,7 +619,7 @@ tw-hook[name="piano2"] {
 </tw-passagedata><tw-passagedata pid="2" name="2" tags="" position="250,150" size="100,100">&lt;div style=&quot;
     padding: 0 20px;
     border-radius: 10px;
-&quot;&gt;[但是，对所做之事的必要性较真，想要从所谓不必要之事中偷懒，这种倾向是危险的。睡眠首先就会被列入没必要的事项清单，毕竟即使不睡觉也丝毫不会感到疲乏。打理自己的衣着外貌，与时俱进地学习必要的知识以融入社会，掩盖自身的异常之处，在这些事情上所花费的精力远远超过换来的那点狩猎上的便利，细究起来也是不必要的事情。顺着这个思路往下想的话，用于从情感匮乏的空心身体中编织吐露复杂乏味言辞的语言能力是必要的吗？用于清醒认知自身处境过度运作产生冗余痛苦的思考能力是必要的吗？到最后除了吸血以外，没有任何事情是真正必要的。但落到那步就跟野兽无异了。
+&quot;&gt;[但是，对所做之事的必要性较真，想要从所谓不必要之事中偷懒，这种倾向是危险的。睡眠首先就会被列入没必要的事项清单，毕竟即使不睡觉也丝毫不会感到疲乏。打理自己的衣着外貌，与时俱进地学习必要的知识以融入社会，掩盖自身的异常之处，在这些事情上所花费的精力远远超过换来的那点狩猎上的便利，细究起来也是不必要的事情。顺着这个思路往下想的话，用于从情感匮乏的空心躯壳中编织吐露复杂乏味言辞的语言能力是必要的吗？用于清醒认知自身处境过度运作产生冗余痛苦的思考能力是必要的吗？到最后除了吸血以外，没有任何事情是真正必要的。但落到那步就跟野兽无异了。
 ]
 &lt;/div&gt;(text-colour:red)[(align:&quot;&lt;==&quot;)+(box:&quot;==XXXXX===&quot;)[(align:&quot;===&gt;&lt;==&quot;)[[继续-&gt;3]]]]</tw-passagedata><tw-passagedata pid="3" name="3" tags="" position="275,275" size="100,100">&lt;div style=&quot;
     padding: 0 20px;
@@ -733,7 +733,10 @@ Happy birthday to you～Happy birthday to you～Happy birthday to you～～
 
 
 
-&lt;/div&gt;&lt;div style=&quot;text-align:center; margin:6px 0;&quot;&gt;(text-colour:red)[(link-repeat: &quot;继续&quot;)[(if: $answer is &quot;&quot;)[(alert: &quot;请先在输入框里填写答案。&quot;)](if: $answer is &quot;PIANO&quot; or $answer is &quot;piano&quot;)[(goto: &quot;11&quot;)](if: $answer is not &quot;&quot; and $answer is not &quot;PIANO&quot; and $answer is not &quot;piano&quot;)[(goto: &quot;错误1&quot;)]]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="14" name="11" tags="" position="550,350" size="100,100">&lt;div style=&quot;
+&lt;/div&gt;&lt;div style=&quot;text-align:center; margin:6px 0;&quot;&gt;(text-colour:red)[(link-repeat: &quot;继续&quot;)
+[(if: $answer is &quot;&quot;)[(alert: &quot;请先在输入框里填写答案。&quot;)](if: $answer is &quot;PIANO&quot; or $answer is &quot;piano&quot;)[(goto: &quot;11&quot;)](if: $answer is not &quot;&quot; and $answer is not &quot;PIANO&quot; and $answer is not &quot;piano&quot;)[(goto: &quot;错误1&quot;)]]]&lt;/div&gt;
+&lt;div style=&quot;text-align:center; margin:-25px 0 6px;&quot;&gt;(text-colour:red)[[返回-&gt;10]]&lt;/div&gt;
+</tw-passagedata><tw-passagedata pid="14" name="11" tags="" position="550,350" size="100,100">&lt;div style=&quot;
     padding: 0 20px;
     border-radius: 10px;
 &quot;&gt;[没错，答案应该是钢琴。
@@ -826,7 +829,9 @@ Happy birthday to you～Happy birthday to you～Happy birthday to you～～
 </tw-passagedata><tw-passagedata pid="21" name="弹琴" tags="" position="525,725" size="100,100">|piano&gt;[钢琴]
 
 |ok&gt;[(link-goto: &quot;继续&quot;, &quot;14&quot;)]
-|bad&gt;[(link-goto: &quot;继续&quot;, &quot;弹错了&quot;)]</tw-passagedata><tw-passagedata pid="22" name="15" tags="" position="550,1050" size="100,100">&lt;div style=&quot;
+|bad&gt;[(link-goto: &quot;继续&quot;, &quot;弹错了&quot;)]
+&lt;div style=&quot;text-align:center; margin-top:-70px;&quot;&gt;(text-colour:red)[[返回-&gt;13]]&lt;/div&gt;
+</tw-passagedata><tw-passagedata pid="22" name="15" tags="" position="550,1050" size="100,100">&lt;div style=&quot;
     padding: 0 20px;
     border-radius: 10px;
 &quot;&gt;未完待续，敬请期待。
